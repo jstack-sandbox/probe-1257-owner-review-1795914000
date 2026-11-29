@@ -8,4 +8,4 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "main workflow ran"
+      - run: echo "session workflow ran"
